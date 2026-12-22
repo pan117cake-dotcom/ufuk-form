@@ -41,19 +41,16 @@
       background-color: var(--bg-page);
       color: var(--text-main);
       line-height: 1.75;
-      padding-top: var(--nav-height);
+      padding-top: 0;
       overflow-x: clip;
     }
 
-    /* الترويسة الثابتة - متوافقة مع Safari ومتصفح تليجرام */
+    /* الترويسة - مستقرة بأعلى الصفحة في تليجرام وSafari */
     header.site-header {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
+      position: relative;
       width: 100%;
       height: var(--nav-height);
-      z-index: 9999;
+      z-index: 100;
       background: #FFFFFF;
       border-bottom: 1px solid var(--border);
       box-shadow: 0 2px 12px rgba(20, 44, 84, 0.04);
@@ -602,7 +599,7 @@
 </head>
 <body>
 
-  <!-- ترويسة الصفحة الثابتة -->
+  <!-- ترويسة الصفحة -->
   <header class="site-header">
     <a href="#home" class="brand" onclick="goHome(); return false;">
       <img src="logo.png" alt="شعار سلسلة كُتيبات أُفق" onerror="this.style.display='none'">
