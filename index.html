@@ -41,15 +41,16 @@
       background-color: var(--bg-page);
       color: var(--text-main);
       line-height: 1.75;
-      padding-top: 0;
+      padding-top: var(--nav-height);
       overflow-x: clip;
     }
 
-    /* الترويسة الثابتة - متوافقة مع Safari على الآيفون */
+    /* الترويسة الثابتة - مثبتة بطبقة مستقلة في Safari */
     header.site-header {
-      position: sticky;
-      position: -webkit-sticky;
+      position: fixed;
       top: 0;
+      left: 0;
+      right: 0;
       width: 100%;
       height: var(--nav-height);
       z-index: 9999;
@@ -60,6 +61,8 @@
       align-items: center;
       justify-content: space-between;
       padding: 0 5%;
+      -webkit-transform: translateZ(0);
+      transform: translateZ(0);
     }
 
     .brand {
